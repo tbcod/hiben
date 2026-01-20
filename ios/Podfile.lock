@@ -1,0 +1,221 @@
+PODS:
+  - Flutter (1.0.0)
+  - shared_preferences_foundation (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - ThingBluetooth (5.6.2):
+    - ThingSmartUtil (~> 5.13)
+  - ThingMachRegister (0.8.0)
+  - ThingMbedtls (3.5.2)
+  - ThingOpenSSLSDK (1.1.1-w.4)
+  - ThingSmartActivatorCoreKit (5.9.0):
+    - ThingSmartBaseKit (~> 5.0)
+    - ThingSmartDeviceCoreKit (~> 5.0)
+    - ThingSmartPairingCoreKit (~> 5.3)
+    - ThingSmartSocketChannelKit (~> 5.0)
+    - ThingSmartUtil (~> 5.14)
+  - ThingSmartActivatorKit (5.60.3):
+    - ThingSmartActivatorCoreKit (~> 5.2)
+    - ThingSmartDeviceKit (~> 5.0)
+    - YYModel
+  - ThingSmartBaseBLEKit (1.0.0):
+    - ThingSmartUtil (~> 5.12)
+  - ThingSmartBaseKit (5.8.8):
+    - ThingSmartMQTTChannelKit (~> 5.0)
+    - ThingSmartNetworkKit (~> 5.0)
+    - ThingSmartUtil (~> 5.0)
+    - YYModel
+  - ThingSmartBeaconKit (5.4.3):
+    - ThingSmartBaseBLEKit (~> 1.0)
+    - ThingSmartBaseKit (~> 5.0)
+    - ThingSmartBLECoreKit (~> 5.0)
+    - ThingSmartDeviceCoreKit (~> 5.14)
+    - ThingSmartUtil (~> 5.14)
+  - ThingSmartBLECoreKit (5.13.5):
+    - ThingBluetooth (< 10.0, ~> 5.5)
+    - ThingSmartBaseBLEKit (~> 1.0)
+    - ThingSmartUtil (~> 5.18)
+    - YYModel
+  - ThingSmartBLEKit (5.14.6):
+    - ThingBluetooth (< 10.0, ~> 5.6)
+    - ThingSmartBaseBLEKit (~> 1.0)
+    - ThingSmartBaseKit (~> 5.0)
+    - ThingSmartBeaconKit (~> 5.0)
+    - ThingSmartBLECoreKit (~> 5.13)
+    - ThingSmartDeviceCoreKit (~> 5.15)
+    - ThingSmartUtil (~> 5.17)
+  - ThingSmartBLEMeshKit (5.13.3):
+    - ThingBluetooth (< 10.0, ~> 5.4)
+    - ThingSmartActivatorCoreKit (~> 5.0)
+    - ThingSmartBaseBLEKit (~> 1.0)
+    - ThingSmartBaseKit (~> 5.0)
+    - ThingSmartDeviceCoreKit (~> 5.14)
+    - ThingSmartUtil (~> 5.14)
+  - ThingSmartCryption (5.0.0)
+  - ThingSmartDeviceCoreKit (5.24.6.1):
+    - ThingSmartMQTTChannelKit (~> 5.8)
+    - ThingSmartNetworkKit (~> 5.0)
+    - ThingSmartSocketChannelKit (~> 5.0)
+    - ThingSmartUtil (~> 5.18)
+    - YYModel
+  - ThingSmartDeviceKit (5.14.2):
+    - ThingMachRegister
+    - ThingSmartBaseKit (~> 5.0)
+    - ThingSmartDeviceCoreKit (~> 5.20)
+    - ThingSmartMQTTChannelKit (~> 5.5)
+    - ThingSmartNetworkKit (>= 5.7.10)
+    - ThingSmartShareKit (~> 5.0)
+    - YYModel
+  - ThingSmartFeedbackKit (5.0.0):
+    - ThingSmartBaseKit (~> 5.0)
+    - YYModel
+  - ThingSmartHomeKit (6.11.0.5):
+    - ThingBluetooth (= 5.6.2)
+    - ThingMachRegister (= 0.8.0)
+    - ThingMbedtls (= 3.5.2)
+    - ThingOpenSSLSDK (~> 1.1.1-w.4)
+    - ThingSmartActivatorCoreKit (= 5.9.0)
+    - ThingSmartActivatorKit (= 5.60.3)
+    - ThingSmartBaseBLEKit (= 1.0.0)
+    - ThingSmartBaseKit (= 5.8.8)
+    - ThingSmartBeaconKit (= 5.4.3)
+    - ThingSmartBLECoreKit (= 5.13.5)
+    - ThingSmartBLEKit (= 5.14.6)
+    - ThingSmartBLEMeshKit (= 5.13.3)
+    - ThingSmartCryption
+    - ThingSmartDeviceCoreKit (= 5.24.6.1)
+    - ThingSmartDeviceKit (= 5.14.2)
+    - ThingSmartFeedbackKit (= 5.0.0)
+    - ThingSmartMessageKit (= 5.6.5)
+    - ThingSmartMQTTChannelKit (= 5.8.2)
+    - ThingSmartNetworkKit (= 5.10.3)
+    - ThingSmartPairingCoreKit (= 5.6.2)
+    - ThingSmartSceneCoreKit (= 5.19.1)
+    - ThingSmartSceneKit (= 4.0.0)
+    - ThingSmartShareKit (= 5.4.0)
+    - ThingSmartSocketChannelKit (= 5.0.11)
+    - ThingSmartTimerKit (= 5.0.0)
+    - ThingSmartUtil (= 5.19.0)
+    - YYModel
+  - ThingSmartMessageKit (5.6.5):
+    - ThingSmartBaseKit
+    - YYModel
+  - ThingSmartMQTTChannelKit (5.8.2):
+    - ThingSmartUtil (>= 5.0.0)
+  - ThingSmartNetworkKit (5.10.3):
+    - ThingSmartUtil (>= 5.19.0)
+    - YYModel
+  - ThingSmartPairingCoreKit (5.6.2):
+    - ThingSmartMQTTChannelKit (>= 5.0.0)
+    - ThingSmartSocketChannelKit (>= 5.0.0)
+    - ThingSmartUtil (>= 5.19.0)
+    - YYModel
+  - ThingSmartSceneCoreKit (5.19.1):
+    - ThingSmartBaseKit
+    - ThingSmartDeviceCoreKit
+    - ThingSmartNetworkKit (>= 5.7.10)
+    - YYModel
+  - ThingSmartSceneKit (4.0.0):
+    - ThingSmartBaseKit
+    - ThingSmartDeviceKit
+    - ThingSmartSceneCoreKit
+  - ThingSmartShareKit (5.4.0):
+    - ThingSmartBaseKit (~> 5.0)
+    - ThingSmartDeviceCoreKit (~> 5.0)
+  - ThingSmartSocketChannelKit (5.0.11):
+    - ThingSmartUtil (>= 5.0.0)
+  - ThingSmartTimerKit (5.0.0):
+    - ThingSmartBaseKit (~> 5.0)
+    - ThingSmartDeviceCoreKit (~> 5.0)
+    - YYModel
+  - ThingSmartUtil (5.19.0):
+    - ThingMbedtls (= 3.5.2)
+    - ThingOpenSSLSDK (~> 1.1.1-t.0)
+  - tuya_home_sdk_flutter (0.0.2):
+    - Flutter
+    - ThingSmartHomeKit (~> 6.11.0)
+  - YYModel (1.0.4)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - shared_preferences_foundation (from `.symlinks/plugins/shared_preferences_foundation/darwin`)
+  - ThingSmartCryption (from `./ios_core_sdk`)
+  - tuya_home_sdk_flutter (from `.symlinks/plugins/tuya_home_sdk_flutter/ios`)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - YYModel
+  https://github.com/tuya/tuya-pod-specs.git:
+    - ThingBluetooth
+    - ThingMachRegister
+    - ThingMbedtls
+    - ThingOpenSSLSDK
+    - ThingSmartActivatorCoreKit
+    - ThingSmartActivatorKit
+    - ThingSmartBaseBLEKit
+    - ThingSmartBaseKit
+    - ThingSmartBeaconKit
+    - ThingSmartBLECoreKit
+    - ThingSmartBLEKit
+    - ThingSmartBLEMeshKit
+    - ThingSmartDeviceCoreKit
+    - ThingSmartDeviceKit
+    - ThingSmartFeedbackKit
+    - ThingSmartHomeKit
+    - ThingSmartMessageKit
+    - ThingSmartMQTTChannelKit
+    - ThingSmartNetworkKit
+    - ThingSmartPairingCoreKit
+    - ThingSmartSceneCoreKit
+    - ThingSmartSceneKit
+    - ThingSmartShareKit
+    - ThingSmartSocketChannelKit
+    - ThingSmartTimerKit
+    - ThingSmartUtil
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  shared_preferences_foundation:
+    :path: ".symlinks/plugins/shared_preferences_foundation/darwin"
+  ThingSmartCryption:
+    :path: "./ios_core_sdk"
+  tuya_home_sdk_flutter:
+    :path: ".symlinks/plugins/tuya_home_sdk_flutter/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  shared_preferences_foundation: 5086985c1d43c5ba4d5e69a4e8083a389e2909e6
+  ThingBluetooth: 3eb0398479495e871035a565d6dfe60853967436
+  ThingMachRegister: 44c6eb53032ebfdeeaa1b610071e2cc8b5bfa0ff
+  ThingMbedtls: 52721dc4ab458c5bcd4e2d679fc08d1bb716f3a0
+  ThingOpenSSLSDK: 838c9c839f77cad49e23fa007221794965325459
+  ThingSmartActivatorCoreKit: 4420040a0f93df3eb3af933249ff294c5c9fd874
+  ThingSmartActivatorKit: 9c09d6e04c0306d5c7c4be5ed6457beb7b4385ad
+  ThingSmartBaseBLEKit: ce4744d0ef3f4327b8c6c1f101a5836b804b7484
+  ThingSmartBaseKit: ab0052591956788fce26b3be2f0bfef04e08994c
+  ThingSmartBeaconKit: d5507eea8d118a8ef96abcbd79816c207dffdf41
+  ThingSmartBLECoreKit: 7542cf71dbc6b9eb9efb812fdb621bcb47e5978d
+  ThingSmartBLEKit: 67ed5b1a148252141f11c639a847032dc015ea0a
+  ThingSmartBLEMeshKit: 23cf1730f18d52d2b70c98a14f9fa9ff2791e6de
+  ThingSmartCryption: 33906a7bf4d19f26bf90dccde474e2bcba46c21f
+  ThingSmartDeviceCoreKit: 501df4df49d1710a0f13e1bdaf4c30f26e17d350
+  ThingSmartDeviceKit: 5d3fc3a40fec31d9851723ef5a27f3faf57cada2
+  ThingSmartFeedbackKit: 9cdd6d748f06b20fec1076eedae5dc07c3c2e8d0
+  ThingSmartHomeKit: d16f5833f870d643c0e16a4258a6b94d9f81a35b
+  ThingSmartMessageKit: aecf09e5b33a3f1ca9c0dabdcd62f5640c36b4b7
+  ThingSmartMQTTChannelKit: 2e76a6cc2e161a4ee086bef9168cc691c6efc39e
+  ThingSmartNetworkKit: 2eabceb99c6cd0ba4ed5390d6fc552bf892a92c9
+  ThingSmartPairingCoreKit: c4b9e9adfe636a5b458e04f30df8d3724a564063
+  ThingSmartSceneCoreKit: c81f07ddfd4a48b68087d2c1a1b78a0fdfbbf290
+  ThingSmartSceneKit: d738bbf17790e3b4e087cb820f66dfcd5d7aa551
+  ThingSmartShareKit: 5d97cf5e650ba28484c114c871e292a53aa7030f
+  ThingSmartSocketChannelKit: 3251b177c2cb6bb4ec51754ea7e21f2c302ab0da
+  ThingSmartTimerKit: 092435bef111dc7f2086e015643641e7e984bdcd
+  ThingSmartUtil: d0ad7bef1ec517a4be33a853a1c9ee61608c0929
+  tuya_home_sdk_flutter: a7a234db01515bd274d11bb282b3de2225cc67c6
+  YYModel: 2a7fdd96aaa4b86a824e26d0c517de8928c04b30
+
+PODFILE CHECKSUM: e93e53a299efb588fc2dc72ee29bd58f8a5dd705
+
+COCOAPODS: 1.15.2
